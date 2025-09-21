@@ -1,0 +1,58 @@
+[
+  {
+    "id": "wb001",
+    "name": "Hydro Flask Wide Mouth",
+    "brand": "Hydro Flask",
+    "material": "Stainless Steel",
+    "capacity_oz": 32,
+    "price_usd": 44.95,
+    "in_stock": true,
+    "colors": ["Cobalt", "Black", "Pacific"],
+    "features": [
+      "TempShield® double-wall vacuum insulation",
+      "Dishwasher safe",
+      "Flex Cap"
+    ],
+    "image_url": "https://example.com/images/hydro-flask.jpg"
+  },
+  {
+    "id": "wb002",
+    "name": "Nalgene Tritan",
+    "brand": "Nalgene",
+    "material": "Tritan Plastic",
+    "capacity_oz": 32,
+    "price_usd": 12.99,
+    "in_stock": true,
+    "colors": ["Gray", "Blue", "Green"],
+    "features": ["BPA/BPS-free", "Leakproof", "Made in USA"],
+    "image_url": "https://example.com/images/nalgene.jpg"
+  },
+  {
+    "id": "wb003",
+    "name": "Yeti Rambler",
+    "brand": "Yeti",
+    "material": "Stainless Steel",
+    "capacity_oz": 26,
+    "price_usd": 40.0,
+    "in_stock": false,
+    "colors": ["Black", "Navy", "Silver"],
+    "features": ["18/8 stainless steel", "Dishwasher safe", "MagCap™"],
+    "image_url": "https://example.com/images/yeti-rambler.jpg"
+  },
+  {
+    "id": "wb004",
+    "name": "S'well Bottle",
+    "brand": "S'well",
+    "material": "Stainless Steel",
+    "capacity_oz": 17,
+    "price_usd": 35.0,
+    "in_stock": true,
+    "colors": ["Teakwood", "Onyx", "White Marble"],
+    "features": [
+      "Keeps drinks cold for 24 hours",
+      "Triple-walled",
+      "Condensation-free"
+    ],
+    "image_url": "https://example.com/images/swell.jpg"
+  }
+]
